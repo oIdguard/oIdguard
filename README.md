@@ -1,16 +1,17 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**oIdguard/oIdguard** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="left" src="https://github.com/dankovvsky/dankovvsky/blob/8a5ff14b72d75b1340316c2af48e35ccbcb1c327/Untitled1619_20261118070705.png" width="280">
 
-Here are some ideas to get you started:
+<div align="left">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  ${\textsf{\color{#777572}leon}}$   ${\textsf{\color{#959491}or}}$   ${\textsf{\color{#D2D1D0}matt}}$⠀    ${\textsf{\color{#777572}he}}$ ${\textsf{\color{#959491}/}}$ ${\textsf{\color{#D2D1D0}she}}$⠀      
+${\textsf{\color{#E1E0E0}CoS, ULTRAKILL, pathologic,}}$    
+                           ${\textsf{\color{#F0F0EF}8:11, GnB, and others. . .}}$
+
+  ![](https://komarev.com/ghpvc/?username=oIdguard&color=777572&&label=devotees)
+
+
+[strawpage](https://vit811.straw.page/)
+
+
+</div>
