@@ -11,7 +11,7 @@ ${\textsf{\color{#E1E0E0}CoS, ULTRAKILL, pathologic,}}$
   ![](https://komarev.com/ghpvc/?username=oIdguard&color=777572&&label=devotees)
 
 
-[strawpage](https://vit811.straw.page/)
+[oc strawpage](https://harryssite.straw.page/)
 
 
 </div>
