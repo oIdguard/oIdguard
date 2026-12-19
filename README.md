@@ -1,6 +1,6 @@
 <div align="center">
 
-<img align="left" src="https://github.com/dankovvsky/dankovvsky/blob/8a5ff14b72d75b1340316c2af48e35ccbcb1c327/Untitled1619_20261118070705.png" width="280">
+<img align="left" src="https://github.com/oIdguard/oIdguard/blob/ca0987bbc892986f7bd4b4a00780af369a606555/921(2).png" width="280">
 
 <div align="left">
 
